@@ -1,0 +1,14 @@
+.Navbar .dropdown{
+    transition: 0.5s;
+    transform-origin: top;
+    opacity: 0.1;
+    transform: rotateX(90deg);
+}
+.Navbar .dropdown.open{
+    opacity: 1;
+    transform: rotateX(0deg);
+}
+.Navbar .active{
+    color: var(--main-color);
+    text-decoration: underline;
+}

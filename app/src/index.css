@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+@import "tailwindcss";
+
+:root{
+  --main-color : #cece2b ;
+  --secondary-color : #3d464d ;
+}
+
+body{
+  font-family: "Tajawal", sans-serif;
+  background-color: #eee;
+}

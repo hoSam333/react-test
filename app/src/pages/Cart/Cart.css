@@ -1,0 +1,14 @@
+.Cart button:disabled{
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+@media (max-width:768px) {
+    .Cart .test{
+        overflow-x: auto;
+    }
+    .Cart .grid{
+        width: 600px;
+        margin: auto;
+    }
+    
+}

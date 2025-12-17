@@ -1,0 +1,12 @@
+.Auth .btn{
+    transition: 0.5s;
+    border: 2px solid var(--secondary-color);
+}
+.Auth .btn:not(:disabled):hover{
+    background-color: #fff;
+    color: #000;
+}
+.Auth .btn:disabled{
+    opacity: 0.4;
+    cursor: not-allowed;
+}
